@@ -85,21 +85,11 @@ timer.end(id, { continue: false, label: 'done!' }); // final
 
 Console preview:
 
-```
-⏱START: User Login Flow [#0]
-✓ LAP: User Login Flow [validate form] → +12.45ms (lap 1)
-✓ LAP: User Login Flow [call API] → +862.11ms (lap 2)
-✓ LAP: User Login Flow [save to Redux] → +907.34ms (lap 3)
-✓ END: User Login Flow [done!] → +910.21ms (lap 4)
-```
-
-<pre>
 <span style="color:#00bcd4; font-weight: bold;">⏱START: User Login Flow [#0] (id: timer_1_1764002213191)</span>
 <span style="color:#ff9800; font-weight: bold;">✓ LAP: User Login Flow [validate form] → +12.45ms (lap 1)</span>
 <span style="color:#ff9800; font-weight: bold;">✓ LAP: User Login Flow [call API] → +862.11ms (lap 2)</span>
 <span style="color:#ff9800; font-weight: bold;">✓ LAP: User Login Flow [save to Redux] → +907.34ms (lap 3)</span>
 <span style="color:#ff9800; font-weight: bold;">✓ END: User Login Flow [done!] → +910.21ms (lap 4)</span>
-</pre>
 
 ## Example 4 – Inside a React component (real life!)
 
